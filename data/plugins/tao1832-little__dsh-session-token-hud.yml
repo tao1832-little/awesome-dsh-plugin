@@ -1,0 +1,6 @@
+url: https://github.com/tao1832-little/dsh-session-token-hud
+name: tao1832-little/dsh-session-token-hud
+category: usage
+description:
+  en: 'A draggable floating HUD card for the DeepSeek Harness web UI that shows per-session token usage, context-window pressure, and measured tokens per second.'
+  zh: '为 DeepSeek Harness Web 界面添加一块可拖动的悬浮卡片，实时显示当前会话的 token 用量、上下文窗口占用与实测生成速度（tok/s）。'
